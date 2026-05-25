@@ -1,0 +1,202 @@
+/* ======== VARIABLES DE DISEÑO ======== */
+:root {
+    --primary-color: #2a4d69;    /* Azul Marino */
+    --secondary-color: #4a90e2;  /* Azul Brillante */
+    --success-color: #27ae60;    /* Verde (Guardar/Finalizar) */
+    --danger-color: #8a140a;     /* Rojo (Eliminar/Volver) */
+    --info-color: #5bc0de;       /* Cian (Modificar) */
+    --bg-color: #f8f9fc;
+    --text-color: #333;
+    --border-radius: 8px;
+    --shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* ======== ESTILOS GENERALES ======== */
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-color);
+    margin: 0;
+    padding: 40px 20px;
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* Contenedor principal que aplicaremos en los HTML */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    padding: 30px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+}
+
+h1, .titulo-rastro {
+    text-align: center;
+    color: var(--primary-color);
+    font-size: 2rem;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+h2, h3 {
+    color: var(--primary-color);
+    margin-top: 25px;
+}
+
+/* ======== FORMULARIOS MEJORADOS ======== */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 2px;
+}
+
+input {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: var(--border-radius);
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    border-color: var(--secondary-color);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.2);
+}
+
+/* Estilo para campos de solo lectura (como Num_Ref en productoMod.html) */
+input[readonly] {
+    background-color: #f1f1f1;
+    cursor: not-allowed;
+    border-color: #ddd;
+}
+
+/* ======== BOTONES CON PERSONALIDAD ======== */
+button, .btn {
+    display: inline-block;
+    padding: 12px 24px;
+    font-size: 1rem;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    border: none;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    transition: transform 0.1s, background 0.3s;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* Botón principal (Guardar/Importar) */
+button[type="submit"], #btnAdd {
+    background-color: var(--success-color);
+    color: white;
+}
+
+button[type="submit"]:hover, #btnAdd:hover {
+    background-color: #219150;
+}
+
+/* Botón Finalizar Venta */
+#btnFinish {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+/* Botones de acción (Eliminar/Modificar) */
+.btn-eliminar { background-color: var(--danger-color); color: white; }
+.btn-modificar { background-color: var(--info-color); color: white; }
+
+.btn-eliminar:hover { background-color: var(--danger-color); color: white; }
+
+
+/* Botones de "Volver" */
+a[href$=".html"] {
+    display: inline-block;
+    margin-top: 20px;
+    color: #2A4D69FF;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a[href$=".html"]:hover {
+    text-decoration: underline;
+}
+
+/* ======== TABLAS ESTILIZADAS ======== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    overflow: hidden;
+    border-radius: var(--border-radius);
+    box-shadow: 0 0 5px rgba(0,0,0,0.05);
+}
+
+table thead {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+table th, table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+/*table tr:hover {*/
+/*    background-color: #f9fbff;*/
+/*}*/
+
+/* ======== LISTA DE CARRITO (Venta Nueva) ======== */
+#lista {
+    list-style: none;
+    padding: 0;
+}
+
+#lista li {
+    background: #eef4ff;
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    border-left: 5px solid var(--secondary-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Botón Guardar / Acción: Pequeño y discreto */
+button, .btn {
+    padding: 8px 16px;
+    font-size: 13px;
+    background-color: white;
+    color: #2A4D69FF;
+    border: 1px solid #2A4D69FF;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #087d98;
+    color: white;
+}
+
+
+/* Título Gigante y Elegante */
+.titulo-rastro {
+    font-size: 64px;
+    font-family: 'Georgia', serif;
+    text-align: center;
+    text-transform: uppercase;
+    border-bottom: 4px solid #2A4D69FF;
+}

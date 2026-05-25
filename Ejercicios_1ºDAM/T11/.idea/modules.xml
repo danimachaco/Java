@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Ejercicios CRUD/Ejercicios CRUD.iml" filepath="$PROJECT_DIR$/Ejercicios CRUD/Ejercicios CRUD.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Estructura Proyecto/Estructura Proyecto.iml" filepath="$PROJECT_DIR$/Estructura Proyecto/Estructura Proyecto.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Primer ejercicio DATABASE/Primer ejercicio DATABASE.iml" filepath="$PROJECT_DIR$/Primer ejercicio DATABASE/Primer ejercicio DATABASE.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/T11.iml" filepath="$PROJECT_DIR$/.idea/T11.iml" />
+    </modules>
+  </component>
+</project>

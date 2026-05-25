@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="diseñoWeb.css">
+    <title>Nueva Venta</title>
+</head>
+<body>
+
+
+<h1>Nueva Venta</h1>
+
+<form id="form-venta">
+    <label>
+        Num_Ref del producto:
+        <input type="number" id="numRef_prod" required>
+    </label>
+    <br><br>
+
+    <label>
+        Cantidad:
+        <input type="number" id="cantidad_prod" required>
+    </label>
+    <br><br>
+
+    <button id="btnAdd" type="button">Añadir Producto</button>
+    <button id="btnFinish" type="button">Finalizar venta</button>
+    <br><br>
+
+    <h3>Productos añadidos:</h3>
+    <ul id="lista"></ul>
+
+    <h2>Productos disponibles</h2>
+    <table border="1">
+        <thead>
+        <tr>
+            <th>Num Ref</th>
+            <th>Nombre</th>
+            <th>Precio</th>
+            <th>Stock</th>
+        </tr>
+        </thead>
+        <tbody id="tablaProductos"></tbody>
+    </table>
+
+    <br><br>
+</form>
+<br><br>
+<a href="venta.html">Volver a ventas</a>
+
+<script src="ventaNew.js"></script>
+</body>
+</html>
